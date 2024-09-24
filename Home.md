@@ -1,0 +1,65 @@
+# CryptoTracker Wiki
+
+## Overview
+
+CryptoTracker is a Go-based command-line application that allows users to track cryptocurrency prices, set price alerts, and manage user profiles. It offers two types of roles: **Admin** and **User**. Both roles have access to specific features within the app, providing a tailored experience for each type of user.
+
+Users can:
+- View cryptocurrency data in graphical formats.
+- Set alerts for price fluctuations.
+- Request the addition of unsupported cryptocurrencies.
+
+Admins have additional control over user management, including:
+- Adding and deleting users.
+- Escalating roles.
+- Approving or rejecting user requests for unavailable cryptocurrencies.
+
+---
+
+## Features
+
+### For Users:
+- **View Cryptocurrencies:** Users can view the top 10 cryptocurrencies and their data.
+- **Set Price Alerts:** Allows users to set custom price alerts for their chosen cryptocurrencies.
+- **Graphical Representation:** Users can view 30-day graphs of cryptocurrency price trends.
+- **Request Unavailable Cryptos:** Users can request tracking for cryptocurrencies that are not yet supported.
+- **Notification Center:** Notifications are shown to users when they log in, indicating the status of requests or alert updates.
+
+### For Admins:
+- **Manage Users:** Admins can add, delete, and view user profiles.
+- **Delegate Roles:** Admins have the ability to escalate user roles.
+- **Review Unavailable Crypto Requests:** Admins can approve or reject requests for unavailable cryptocurrencies.
+
+---
+
+## Endpoints
+
+These are the endpoints used in CryptoTracker. Each endpoint corresponds to a specific functionality, either for user or admin roles. Full documentation and implementation details for each endpoint are available [here](https://app.swaggerhub.com/apis/AKAWADIA25/crypto-tracker_api/1.0.0).
+
+| Method | Endpoint                                 | Description                                                          |
+|--------|------------------------------------------|----------------------------------------------------------------------|
+| POST   | `/login`                                 | User login                                                           |
+| POST   | `/signup`                                | User signup                                                          |
+| POST   | `/logout`                                | User logout                                                          |
+| GET    | `/users/me`                              | View user profile                                                    |
+| GET    | `/notifications`                         | Check notifications                                                  |
+| GET    | `/cryptos`                               | View top 10 cryptocurrencies                                         |
+| GET    | `/cryptos/{cryptoname}`                  | Search cryptocurrency by name                                        |
+| POST   | `/cryptos/alert`                         | Set a price alert for a cryptocurrency                               |
+| GET    | `/admin/profiles`                        | View all user profiles (Admin only)                                  |
+| DELETE | `/admin/delete/{username}`               | Delete a user (Admin only)                                           |
+| PATCH  | `/admin/delegate/{username}`             | Escalate a user's role (Admin only)                                  |
+| GET    | `/admin/requests`                        | View all unavailable crypto requests (Admin only)                    |
+| GET    | `/admin/requests/{username}`             | View specific user’s unavailable crypto requests (Admin only)        |
+| PUT    | `/admin/requests/{crypto}`               | Approve or reject a request for an unavailable crypto (Admin only)   |
+
+---
+
+## License 
+
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/AmanKawadia26/CLI-Crypto/wiki/LICENSE) file for details.
+
+## Contact
+
+Aman Kawadia - [akawadia25@gmail.com](mailto:akawadia25@gmail.com)
+Project Link: https://github.com/AmanKawadia26/CryptoTracker
