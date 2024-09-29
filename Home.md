@@ -41,7 +41,7 @@ These are the endpoints used in CryptoTracker. Each endpoint corresponds to a sp
 | POST   | `/login`                                 | User login                                                           |
 | POST   | `/signup`                                | User signup                                                          |
 | POST   | `/logout`                                | User logout                                                          |
-| GET    | `/users/me`                              | View user profile                                                    |
+| GET    | [`/users/me`](https://github.com/AmanKawadia26/CLI-Crypto/wiki/User-Endpoints#1-get-user-profile)                              | View user profile                                                    |
 | GET    | `/notifications`                         | Check notifications                                                  |
 | GET    | `/cryptos`                               | View top 10 cryptocurrencies                                         |
 | GET    | `/cryptos/{cryptoname}`                  | Search cryptocurrency by name                                        |
