@@ -11,6 +11,8 @@ Returns notifications of the user.
 ### Request
 - **Method**: GET
 - **URL**: `[http://localhost:5556/notifications`](http://localhost:5556/notifications)
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location 'http://localhost:5556/notifications' \--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFuaXNoIiwicm9sZSI6InVzZXIiLCJleHAiOjE3Mjc3MDgzMDl9.AotIBwFXNTC-OvPYYudcYvshFPw9MhSmS5AYaqG-lss'
