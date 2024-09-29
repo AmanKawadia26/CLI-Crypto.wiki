@@ -14,6 +14,8 @@ Returns a list of all available users. If a username is provided in the query pa
 - **Query Parameters**:
   - **username** (optional): username to fetch a particular user.
     - Example: `anish`
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location 'http://localhost:5556/admin/profiles?username=anish' \
@@ -72,6 +74,8 @@ Deletes a user present.
 - **Path Variables**:
   - **username** : username to delete a particular user.
     - Example: `anish`
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location --request DELETE 'http://localhost:5556/admin/delete/anish'\header'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFkbWluIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzI3NjkwOTAzfQ.hZrUfO-j0X6BfYk33LXmALZLWJhYuJAFgQH5cTluwDg'
@@ -116,6 +120,8 @@ Delegates the status of a user to admin.
 - **Path Variables**:
   - **username** : username to delegate a particular user.
     - Example: `anish`
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location --request PATCH 'http://localhost:5556/admin/delegate/rishabh' \
@@ -169,6 +175,8 @@ Search for unavailable crypto requests from users
 - **Query Parameters**:
   - **crypto** (optional): cryptocurrency name to search for in the requests.
     - Example: `abcdef`
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location 'http://localhost:5556/admin/requests' \--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFkbWluIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzI3NzAzNDg5fQ.hAhIlYf5-7qA233t2rUecEHr4bwnzJKldvWrn8BfF00'
@@ -259,7 +267,8 @@ Search for unavailable crypto requests from users
 - **Query Parameters**:
   - **status** : status whether to accept or reject the request
     - Example: `accepted`
-
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location --request PUT 'http://localhost:5556/admin/requests/WXtdIo?status=Rejected' \
