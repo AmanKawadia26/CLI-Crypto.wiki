@@ -11,6 +11,8 @@ Returns user profile for the user.
 ### Request
 - **Method**: GET
 - **URL**: `[http://localhost:5556/users/me`](http://localhost:5556/users/me)
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location 'http://localhost:5556/users/me' \--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFkbWluIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzI3Njk5ODQxfQ.5Hk8sg7mutR7hQEMj9RcKW1A-lAReLRJPEBOIrObDJQ'
