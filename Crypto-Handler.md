@@ -1,4 +1,4 @@
-# Admin Endpoints
+# Crypto Endpoints
  
 ## 1. **Get Top Cryptocurrencies**
  
