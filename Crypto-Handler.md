@@ -14,6 +14,8 @@ Returns a list of all available top cryptocurrencies. If a count is provided in 
 - **Query Parameters**:
   - **count** (optional): count to fetch details of particular count cryptocurrencies.
     - Example: `5`
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location 'http://localhost:5556/cryptos?count=1' \
@@ -79,6 +81,8 @@ Returns details of specified cryptocurrency.
 ### Request
 - **Method**: GET
 - **URL**: `[http://localhost:5556/cryptos/{cryptoname}`](http://localhost:5556/cryptos/{cryptoname})
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: None
 ```
 curl --location 'http://localhost:5556/cryptos/BTC' \
@@ -142,6 +146,8 @@ Sets a price alert for the cryptocurrency specified
 ### Request
 - **Method**: POST
 - **URL**: `[http://localhost:5556/cryptos/alert`](http://localhost:5556/cryptos/alert)
+- **Headers**:
+  - `Authorization: Bearer <JWT-TOKEN>`
 - **Body**: 
 ```json
    {
